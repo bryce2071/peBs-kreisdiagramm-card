@@ -953,7 +953,7 @@
   window.customCards = window.customCards || [];
   window.customCards.push({
     type: TAG,
-    name: "Kreisdiagramm",
+    name: "peBs Kreisdiagramm",
     description: "Anteile mehrerer Werte als Kreisdiagramm (Donut) mit der Summe in der Mitte, frühere Tage per Pfeil oder Kalender.",
   });
   console.info(`%c KREISDIAGRAMM-CARD %c ${VERSION} `, "color:#fff;background:#ff9800;font-weight:600", "color:#ff9800");
