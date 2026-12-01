@@ -12,7 +12,7 @@ long-term statistics) with arrows or a date picker. German user interface.*
 ## Installation
 
 1. **Einstellungen → Marketplace → Über Link hinzufügen** und
-   `https://github.com/bryce2071/kreisdiagramm-card` eintragen (Typ *Dashboard*), dann **Kreisdiagramm**
+   `https://github.com/bryce2071/peBs-kreisdiagramm-card` eintragen (Typ *Dashboard*), dann **Kreisdiagramm**
    herunterladen. Die Ressource trägt der Marketplace selbst ein.
 2. Browser bzw. App einmal neu laden. Danach steht „Kreisdiagramm“ in der Kartenauswahl.
 
