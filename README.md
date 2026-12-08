@@ -64,6 +64,10 @@ hinzufügen“ eine weitere Entität anhängen. Ohne eigene Farbe gilt die Farbe
   `total_increasing`), z. B. Tageszähler oder Energiezähler.
 - Energie-Einheiten (Wh, kWh, MWh …) werden für frühere Tage in die Einheit der ersten Entität umgerechnet.
 
+## Markieren und kopieren
+
+Texte und Zahlen lassen sich markieren – am Handy lange antippen, am Rechner mit der Maus ziehen oder doppelt klicken – und dann wie gewohnt kopieren. Home Assistant sperrt das im Dashboard sonst. Solange etwas markiert ist, aktualisiert sich die Karte nicht, damit die Markierung bleibt; danach holt sie es nach. Werte in der Legende und in der Mitte lassen sich markieren; Antippen öffnet wie bisher die Details.
+
 ## Hinweise
 
 - Wer die Datei vorher von Hand eingebunden hatte (`/local/kreisdiagramm-card.js`), entfernt diese
